@@ -397,9 +397,3 @@ flowchart TD
 ## 免责声明
 
 本工具仅供学习和研究使用，请谨慎执行系统命令，避免对系统造成损害。使用本工具产生的一切后果由使用者自行承担。
-
-## 项目讨论
-
-扫描进群，参与讨论。
-
-![image.png](https://raw.gitcode.com/user-images/assets/9727170/c20e6d7e-2349-4582-bd6f-4556c2ade3dc/image.png 'image.png')
